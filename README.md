@@ -449,4 +449,6 @@ tags = merge(
    → 使用 moved 块无损迁移状态，不要直接改名（会导致先删后建）
 ```
 
+# 15. 多账号/多站点/多环境情况下，请用 `Directory-per-Environment`，单纯`workspace`隔离已经没办法管理了。
+
 
